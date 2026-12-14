@@ -8,7 +8,4 @@ record Student(
         String phone,
         String email
 ) {
-    String fullName() {
-        return lastName() + " " + firstName() + " " + middleName();
-    }
 }
